@@ -1,5 +1,5 @@
 # Sakshi-Devops
-1. Five DevOps Concepts
+**1. Five DevOps Concepts**
 1. Continuous Integration (CI)
 
 CI is the practice of frequently integrating code changes into a shared repository, followed by automated builds and tests to ensure the changes do not break the system.
@@ -22,7 +22,7 @@ Using tools like Git to track changes, collaborate on code, and maintain a histo
 
 
 
-2. Steps to Complete the Assignment
+**2. Steps to Complete the Assignment**
 A. Create the Dockerfile
 I created a Dockerfile containing basic Linux commands using an Alpine base image.
 B. Build the Docker Image
@@ -39,7 +39,7 @@ git remote add origin https://github.com/yourusername/basic-linux-docker.git
 git push -u origin main
 
 
-3. How This Assignment Helps Learn DevOps, Linux, Git, and Docker
+**3. How This Assignment Helps Learn DevOps, Linux, Git, and Docker**
 * DevOps — You learn core DevOps concepts like CI/CD, IaC, and containerization.
 * Linux — Running Linux commands inside the Dockerfile helps understand system-level operations.
 * Git — Pushing the project to GitHub teaches version control, commits, branches, and collaboration.
