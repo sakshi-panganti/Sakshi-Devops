@@ -1,47 +1,29 @@
-# Sakshi-Devops
-**1. Five DevOps Concepts**
+DevOps Assignment
+1. Five DevOps Concepts (Explained Simply)
 1. Continuous Integration (CI)
-
-CI is the practice of frequently integrating code changes into a shared repository, followed by automated builds and tests to ensure the changes do not break the system.
-
+This means developers frequently upload (integrate) their code to a shared GitHub repository, and automatic tests ensure the code works properly.
 2. Continuous Delivery (CD)
-
-CD ensures that software can be reliably released at any time. Every code change is automatically tested, packaged, and prepared for deployment.
-
-3. Infrastructure as Code (IaC)
-
-IaC is the practice of managing and provisioning computing resources using machine-readable files instead of manual processes.
-
-4. Containerization
-
-This involves packaging applications and their dependencies into containers to ensure consistency across development, testing, and production environments.
-
+After CI, the application is automatically prepared for release. Every code change becomes ready to deploy with just one click.
+3. Containerization
+This means packaging an application and its environment (Linux tools, dependencies, libraries) into a lightweight unit called a Docker container.
+4. Infrastructure as Code (IaC)
+Instead of manually setting up servers, everything is configured using code files. This makes infrastructure faster, repeatable, and error-free.
 5. Version Control
+Using Git to track changes, restore old versions, collaborate, and upload code to GitHub safely.
+2. Steps to Complete Assignment (From Zero to Finish)
+Below are the exact steps followed to complete the assignment.
+Step 1: Create Project Folder
+mkdir docker-devops-assignment
+cd docker-devops-assignment
+Step 2: Create Dockerfile
+nano Dockerfile
+Paste the Dockerfile code → Save → Exit.
+Step 3: Create README.md
+nano README.md
+Paste this assignment content → Save → Exit.
+Step 4: Build Docker Image
+docker build -t linux-basic-image .
+Step 5: Run Docker Container
+docker run -it linux-basic-image
+Inside the container, use basic
 
-Using tools like Git to track changes, collaborate on code, and maintain a history of modifications.
-
-
-
-**2. Steps to Complete the Assignment**
-A. Create the Dockerfile
-I created a Dockerfile containing basic Linux commands using an Alpine base image.
-B. Build the Docker Image
-Commands used:
-docker build -t basic-linux-ops .
-C. Run the Docker Container
-docker run basic-linux-ops
-D. Initialize Git Repository
-git init
-git add .
-git commit -m "Added Dockerfile and README"
-E. Connect to GitHub Repository
-git remote add origin https://github.com/yourusername/basic-linux-docker.git
-git push -u origin main
-
-
-**3. How This Assignment Helps Learn DevOps, Linux, Git, and Docker**
-* DevOps — You learn core DevOps concepts like CI/CD, IaC, and containerization.
-* Linux — Running Linux commands inside the Dockerfile helps understand system-level operations.
-* Git — Pushing the project to GitHub teaches version control, commits, branches, and collaboration.
-* Docker — You learn how Dockerfiles are written, how images are built, and how containers are run.
-This assignment provides hands-on experience with real DevOps tools and workflows, helping build practical understanding.
